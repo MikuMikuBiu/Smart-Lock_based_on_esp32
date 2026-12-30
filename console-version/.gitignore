@@ -1,0 +1,5 @@
+# Dev-C++ / MinGW 编译生成文件
+*.o
+Makefile.win
+*.exe
+*.layout
