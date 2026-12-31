@@ -1,24 +1,39 @@
-#include "get_pwd.h"
-#include "read_pwd.h"
 #include <cstdio>
+#include <iostream>
+#include "get_key_in.h"
+#include "pwd.h"
+#include "admin.h"
 
 int main()
 {
-	string password = readPwd("pwd.txt");
-	string key_in;
+	string mode, key_in;
 	int i = 5;
 	
-	while(i)
+	while (i)
 	{
-		key_in = getPwd();
+		printf("%d/5> ", i);
 		
-		if(key_in == password)
+		cin >> key_in;
+		
+		if (key_in == "*" && isAdmin())
+		{
+			setPwd();
+			i = 5;
+		}
+		else if (key_in == "*")
+		{
+			adminWrong();
+		}
+		else if (key_in == readPwd())
 		{
 			printf("Passed\n");
 			return 0;
 		}
-		i --;
-		printf("Wrong\n");
+		else
+		{
+			i --;
+			printf("Wrong\n");
+		}
 	}
 	
 	printf("Locked\n");

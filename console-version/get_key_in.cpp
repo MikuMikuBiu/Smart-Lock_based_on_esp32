@@ -1,7 +1,7 @@
-#include "get_pwd.h"
 #include <iostream>
+#include "get_key_in.h"
 
-string getPwd()
+string getKeyIn()
 {
 	string key_in;
 	cin >> key_in;
