@@ -24,7 +24,7 @@
 5/5> 111111
 Wrong
 4/5> *
-4/5> 123456
+123456
 Please key in new password: 654321
 5/5> 654321
 Passed
