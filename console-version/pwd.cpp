@@ -28,7 +28,8 @@ bool writePwd(string new_password)
 	{
 		file << new_password;
 		file.close();
+		return 1;
 	}
 	
-	return 1;
+	return 0;
 }

@@ -4,13 +4,14 @@
 #include <fstream>
 #include "admin.h"
 #include "pwd.h"
+#include "get_key_in.h"
 
 using namespace std;
 
 bool isAdmin()
 {
 	string key_in;
-	cin >> key_in;
+	key_in = getKeyIn();
 	
 	if(key_in == readPwd())
 		return true;
@@ -23,7 +24,7 @@ void setPwd()
 	string password;
 	int j = 0;
 	printf("Please key in new password: ");
-	cin >> password;
+	password = getKeyIn();
 	
 	for (; j < 7; j ++)
 	{
@@ -44,7 +45,8 @@ void setPwd()
 		return ;
 	}
 	
-	writePwd(password);
+	if(! writePwd(password))
+		printf("Failed: Write in failed.\n");
 	
 	return ;
 }

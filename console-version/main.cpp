@@ -13,7 +13,7 @@ int main()
 	{
 		printf("%d/5> ", i);
 		
-		cin >> key_in;
+		key_in = getKeyIn();
 		
 		if (key_in == "*" && isAdmin())
 		{
