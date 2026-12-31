@@ -36,7 +36,7 @@ Passed
 
 ```text
 4/5> *
-4/5> 000000
+000000
 Admin password wrong
 4/5> 
 ```
