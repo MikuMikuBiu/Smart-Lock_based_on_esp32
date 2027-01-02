@@ -16,6 +16,7 @@ bool displayInit()
   return 1;
 }
 
+
 bool displayText(const char *text, int size)
 {
   screen.setTextColor(SSD1306_WHITE);
@@ -40,6 +41,7 @@ bool displayText(const char *text, int size)
   return 1;
 }
 
+
 bool displayTextWalk(const char *text, int size)
 {
   char one_ch[2] = "\0";
@@ -53,6 +55,7 @@ bool displayTextWalk(const char *text, int size)
 
   return 1;
 }
+
 
 void displayReset(const char *text)
 {
