@@ -57,13 +57,13 @@ bool displayTextWalk(const char *text, int size)
 }
 
 
-void displayReset(const char *text)
+void displayReset(const char *text, int size)
 {
   screen.clearDisplay();
   ln = 0;
   ch = 0;
   if (text != nullptr)
-    displayText(text);
+    displayText(text, size);
   else
     screen.display();
 }
